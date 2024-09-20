@@ -1,0 +1,6 @@
+# So you want to build a generator… by Kate Compton
+Regarding the “rules of aesthetics” mentioned in the article as a framework, I have some foundation in design aesthetics, so I'm often bound by these rules when it comes to visuals. Of course I strongly agree with the idea that there is no frame but it can give some inspiration. The randomness of the generation and the parametric visual complexity of 3D is something I really want to experiment with, and designing such a generator would be something I would look forward to.
+
+# The introduction of Software Studies: A Lexicon by Matthew Fuller
+
+Different programming languages require training in different programming logics, and these applications of digital computing through computers affect our digitized lives. We are now surrounded by digitization, which affects us both in terms of user interfaces and media visuals. Hidden biases behind algorithms exist, and authors' analyses are biased against this “seemingly objective” information. This is a question for designers and writers to ponder.
