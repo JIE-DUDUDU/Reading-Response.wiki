@@ -1,3 +1,5 @@
 ![d10871724ff513a5790175ebba8a84b](https://github.com/user-attachments/assets/20f5151b-f7fa-4f5b-9296-16dfa99c2fcd)
 
+Covering machine
+
 I designed it so that being attracted to the carrot from the rabbit in the direction of the netting would cause the pole on the netting to rotate, driving the golf clubs that are fixed at the top of the pole. The golf club being pushed pushes the weight on the shelf to the right. The bag is pushed down and falls into the dish on the lever below. As the right side of the lever is then lifted, the left side of the lever is lifted upward and the rope tied to the lever is pulled upward. The rope is then turned by a pulley fixed to the ceiling by a loop fastened to the floor, and the four ropes above the iron hooks are retracted, and a tensile force is exerted on the loops on the backs of the hooks so that the hooks are lifted up, allowing the blanket to fall from above because of the force of gravity and because of the hooks coming off. Which part of the blanket is covered or which hook falls off is random.
