@@ -1,0 +1,3 @@
+Reading  
+
+The author reveals how algorithms and search engines perpetuate bias and discrimination. This made me realize that there are many unseen influences behind the technology we use daily. It’s easy to overlook the biases that may exist in the tools we use every day. We are not just users of technology; we should also pay attention to the social impacts behind these technologies. As users and consumers of technology, we must remain vigilant and actively seek to understand the implications of our digital choices.
