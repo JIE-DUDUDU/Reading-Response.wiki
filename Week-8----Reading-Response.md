@@ -1,0 +1,12 @@
+Lecture: Catherine D’ignazio, Feminist Data Visualizatio  
+
+In her lecture, Catherine D'Ignazio proposed that the concept of feminist data visualization is not just about women or gender equality but about inclusivity, transparency, and social justice. We need to consciously reveal these hidden dynamics, making data more authentically reflect the diversity and complexity of different groups. One example from the lecture that left a deep impression on me was related to visualizing household income data. Traditional income charts may simply display differences in income levels but often overlook other social factors affecting income, such as race, gender, and educational background. D'Ignazio mentioned that if we include these factors in the visualization, although it might make the chart more complex, it can provide a more complete picture of the issue's depth, revealing, for example, the impact of systemic racial discrimination or gender inequality on income. This made me realize that data visualization is not merely a technical task; it’s a way to tell real stories. Especially for groups that are often overlooked or misunderstood, it can serve as a tool for empowerment.
+
+Additionally, D'Ignazio emphasized the importance of context. She pointed out that traditional data charts often ignore the story behind the data—how the data was collected, why it was collected, and even who collected it. These details may seem insignificant, but they actually have a huge impact on how the data is interpreted. For example, suppose we are analyzing a city’s health data. Without including information on the location, time, and method of data collection, the analysis might lose relevance and could easily lead to misinterpretation. This made me rethink how to more comprehensively display contextual information in future visualization designs, allowing the audience to see the more authentic and complex stories behind the data, which is a very challenging task.  
+  
+  
+
+On Rational, Scientific, Objective Viewpoints from Mythical, Imaginary, Impossible Standpoints  
+
+The most profound insight I gained from this chapter is that data science is not just about technical operations; it also involves ethics and social responsibility. Recognizing the subjectivity of data increases our sense of responsibility, bringing data closer to authentic human experiences. I hope to apply this understanding in my design practice.
+
