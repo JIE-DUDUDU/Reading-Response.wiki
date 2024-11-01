@@ -1,0 +1,3 @@
+W. E. B. Du Bois’s Data Portraits (Intro and Plates) by Britt Rusert and Whitney Battle-Baptiste   
+
+These visual works are rich in color and narrative. For me, visualization is a challenging task—not so much because of data analysis but due to the need for innovation in various forms of visual presentation. Du Bois had a unique understanding of data visualization; he saw it not merely as a tool for conveying information but as a medium of art and social engagement. I believe this is something we should study closely—how to make visual transformation more engaging is the real challenge.
